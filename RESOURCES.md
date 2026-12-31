@@ -22,7 +22,6 @@ Public static deployments of the 177-device Connect IQ specs reference:
 - **Firebase Hosting**: [https://wristdial-garmin.web.app/](https://wristdial-garmin.web.app/)
 - **Render**: [https://garmin-connectiq-device-specs.onrender.com/](https://garmin-connectiq-device-specs.onrender.com/)
 - **GitBook**: [https://wristdial-garmin-docs.gitbook.io/wristdial-garmin-docs-docs/](https://wristdial-garmin-docs.gitbook.io/wristdial-garmin-docs-docs/)
-- **Surge.sh**: [https://wristdial-garmin.surge.sh/](https://wristdial-garmin.surge.sh/)
 - **SourceHut Pages**: [https://wristdial.srht.site/](https://wristdial.srht.site/)
 - **Appwrite Sites**: [https://my-website-wf7d.appwrite.network/](https://my-website-wf7d.appwrite.network/)
 - **Wasmer Edge**: [https://wristdial-garmin.wasmer.app/](https://wristdial-garmin.wasmer.app/)
@@ -78,6 +77,9 @@ Public static deployments of the 177-device Connect IQ specs reference:
 ## Developer Sandboxes, Creator Hubs & Community Profiles
 
 - **Kit Creator Newsletter Site**: [https://wristdial-garmin-catalog.kit.com/profile](https://wristdial-garmin-catalog.kit.com/profile)
+- **GitLab Profile**: [https://gitlab.com/cherryeveli](https://gitlab.com/cherryeveli)
+- **PUSH.fm Smart Bio Hub**: [https://push.fm/fl/di50t2axwristdial](https://push.fm/fl/di50t2axwristdial)
+- **Campsite.bio Link Hub**: [https://campsite.bio/cherryeveliwristdial](https://campsite.bio/cherryeveliwristdial)
 - **Bio.site Link Hub**: [https://bio.site/wristdial](https://bio.site/wristdial)
 - **Beacons.ai Link Hub**: [https://beacons.ai/wristdial](https://beacons.ai/wristdial)
 - **Link.me Hub**: [https://link.me/wristdial](https://link.me/wristdial)
@@ -93,4 +95,3 @@ Public static deployments of the 177-device Connect IQ specs reference:
 - **Wokwi Embedded Reference**: [https://wokwi.com/projects/484934128252327937](https://wokwi.com/projects/484934128252327937)
 - **Go Playground Device Spec Snippet**: [https://go.dev/play/p/re4tt0YSr5p](https://go.dev/play/p/re4tt0YSr5p)
 - **Compiler Explorer Spec Struct**: [https://godbolt.org/z/E4be8jW48](https://godbolt.org/z/E4be8jW48)
-- **Coggle Device Architecture Mindmap**: [https://coggle.it/diagram/azYt6gn7iCIe9Ztd/t/-](https://coggle.it/diagram/azYt6gn7iCIe9Ztd/t/-)
