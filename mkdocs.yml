@@ -1,0 +1,5 @@
+site_name: Garmin Connect IQ Device Specs & WristDial Free Catalog
+site_description: Open MIT dataset of 177 Garmin Connect IQ watches and WristDial's 1,193 pure-free watch faces and offline apps.
+site_url: https://wristdial.com/
+nav:
+  - Home: index.md
