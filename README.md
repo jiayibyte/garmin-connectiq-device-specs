@@ -22,6 +22,7 @@ Built on top of this dataset at **[wristdial.com](https://wristdial.com)**:
 - **In-Browser Watch Face Studio**: [https://wristdial.com/studio/](https://wristdial.com/studio/)
 - **Free Offline Garmin Maps Hub**: [https://wristdial.com/maps/](https://wristdial.com/maps/)
 - **Open-Source AI Watchface Builder Skill** (for Claude Code, Codex & Gemini coding agents): [https://wristdial.com/ai-watchface-skill/](https://wristdial.com/ai-watchface-skill/)
+- **Community Mirrors, Technical Guides & Interactive Demos**: See [RESOURCES.md](./RESOURCES.md) for static dataset mirrors, technical write-ups, archival DOI references, and interactive showcases.
 
 ## Quick Sample (`data/garmin_devices_177.csv`)
 
